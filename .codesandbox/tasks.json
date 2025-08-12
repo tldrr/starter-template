@@ -1,0 +1,21 @@
+{
+  "tasks": {
+    "dev": {
+      "name": "Development Server",
+      "command": "npm run dev",
+      "runAtStart": true,
+      "restartOn": {
+        "files": ["package.json", "package-lock.json"], 
+	"clone": true,
+        "resume": true
+      }
+    },
+    "build": {
+      "name": "Production Build",
+      "command": "npm run build",
+      "preview": {
+        "port": 4000
+      }
+    }
+  }
+}
