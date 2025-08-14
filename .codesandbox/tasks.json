@@ -1,4 +1,7 @@
 {
+  "setupTasks": [
+    "npm install"
+  ],
   "tasks": {
     "dev": {
       "name": "Development Server",
@@ -6,15 +9,11 @@
       "runAtStart": true,
       "restartOn": {
         "files": ["package.json", "package-lock.json"], 
-	"clone": true,
+	      "clone": true,
         "resume": true
-      }
-    },
-    "build": {
-      "name": "Production Build",
-      "command": "npm run build",
+      },
       "preview": {
-        "port": 4000
+        "port": 8080
       }
     }
   }
